@@ -1,61 +1,52 @@
-### US Spec Calibrations
-| Calibration ID | Year | Trans | Kind | Status |
+### Identified Calibrations
+| ID | Year | Trans | Spec | Status |
 |----------------|------|-------|------|--------|
-|LFG1|2006-07|AT|FED|Alpha|
-|LFG2|2006-07|6MT|FED||
-|LFG3|2006-07|5MT|FED|Alpha|
-|LFN3|2006-07|AT|CALI|||
-|LFN4|2006-07|6MT|CALI|||
-|LFN5|2006-07|5MT|CALI|Alpha|
-|LF4W|2008|AT|FED|||
-|LF4X|2008|6MT|FED|Beta|
-|LF5A|2008|5MT|FED|||
-|LF5B|2008|AT|CALI|||
-|LF5C|2008|6MT|CALI|||
-|LF5D|2008|5MT|CALI|||
-|LF9V|2009|6MT|FED|Beta|
-|LF9W|2009|5MT|FED|||
-|LF9X|2009|AT|FED|||
-|LFAA|2009|6MT|CALI|||
-|LFAB|2009|5MT|CALI|||
-|LFAC|2009|AT|CALI|||
-|LFDJ|2010|6MT|FED|Alpha|
-|LFDK|2010|5MT|FED|||
-|LFDL|2010|AT|FED|||
-|LFDM|2010|6MT|CALI|||
-|LFDN|2010|5MT|CALI|||
-|LFDP|2010|AT|CALI|||
+|L831|2008-07|5MT|Euro|Alpha|
+|LFG1|2006-07|AT|Fed|Alpha|
+|LFG2|2006-07|6MT|Fed||
+|LFG3|2006-07|5MT|Fed|Alpha|
+|LFN3|2006-07|AT|Cali|||
+|LFN4|2006-07|6MT|Cali|||
+|LFN5|2006-07|5MT|Cali|Alpha|
+|LF4W|2008|AT|Fed|||
+|LF4X|2008|6MT|Fed|Beta|
+|LF5A|2008|5MT|Fed|||
+|LF5B|2008|AT|Cali|||
+|LF5C|2008|6MT|Cali|||
+|LF5D|2008|5MT|Cali|||
+|LF9V|2009|6MT|Fed|Beta|
+|LF9W|2009|5MT|Fed|||
+|LF9X|2009|AT|Fed|||
+|LFAA|2009|6MT|Cali|||
+|LFAB|2009|5MT|Cali|||
+|LFAC|2009|AT|Cali|||
+|LFDJ|2010|6MT|Fed|Alpha|
+|LFDK|2010|5MT|Fed|||
+|LFDL|2010|AT|Fed|||
+|LFDM|2010|6MT|Cali|||
+|LFDN|2010|5MT|Cali|||
+|LFDP|2010|AT|Cali|||
 |LFGJ|2011-12|6MT|Fed|||
-|LFGK|2011-12|5MT|FED|||
-|LFGL|2011-12|AT|FED|||
-|LFGM|2011-12|6MT|CALI|Alpha|
-|LFGN|2011-12|5MT|CALI|||
-|LFGP|2011-12|AT|CALI|||
-|LFLM|2013-15|6MT|FED|Alpha|
-|LFLN|2013-15|5MT|FED|||
-|LFLP|2013-15|6MT|CALI|Beta|
-|LFLR|2013-15|5MT|CALI|||
-|LFLX|2013-15|AT|FED|Alpha|
-|LFMA|2013-15|AT|CALI|Alpha|
+|LFGK|2011-12|5MT|Fed|||
+|LFGL|2011-12|AT|Fed|||
+|LFGM|2011-12|6MT|Cali|Alpha|
+|LFGN|2011-12|5MT|Cali|||
+|LFGP|2011-12|AT|Cali|||
+|LFLM|2013-15|6MT|Fed|Alpha|
+|LFLN|2013-15|5MT|Fed|||
+|LFLP|2013-15|6MT|Cali|Beta|
+|LFLR|2013-15|5MT|Cali|||
+|LFLX|2013-15|AT|Fed|Alpha|
+|LFMA|2013-15|AT|Cali|Alpha|
+|LFZZ|???|???|Euro|Alpha|
 
-### Non-US Spec Calibrations
-| Calibration ID | Year | Trans | Kind | Status |
-|----------------|------|-------|------|--------|
-|L831|???|???|Euro|WIP|
-|LFZZ|???|???|Euro|WIP|
 
-### Master Calibration List 
-| Calibration ID | 
+### Unidentified Calibrations
+| ID | 
 |----------------|
-|~~L831~~|
 |L843|
 |L862|
 |LF4W|
-|~~LF4X~~|
-|~~LF5A~~|
-|~~LF5B~~|
-|~~LF5C~~|
-|~~LF5D~~|
 |LF6J|
 |LF8H|
 |LF9H|
@@ -63,37 +54,13 @@
 |LF9R|
 |LF9S|
 |LF9T|
-|~~LF9V~~|
-|~~LF9W~~|
-|~~LF9X~~|
-|~~LFAA~~|
-|~~LFAB~~|
-|~~LFAC~~|
 |LFAK|
-|~~LFDJ~~|
-|LFDK|
-|LFDL|
-|LFDM|
-|LFDN|
-|LFDP|
 |LFFC|
 |LFFD|
 |LFFE|
-|LFG1|
-|LFG1|
-|~~LFG2~~|
-|~~LFG3~~|
-|LFG3|
 |LFG7|
 |LFG8|
 |LFG9|
-|LFGJ|
-|LFGK|
-|LFGL|
-|LFGM|
-|LFGN|
-|LFGP|
-|LFGP|
 |LFH9|
 |LFJ1|
 |LFJ5|
@@ -103,15 +70,7 @@
 |LFLP|
 |LFLR|
 |LFLV|
-|LFLX|
-|LFMA|
-|LFMA|
 |LFMB|
 |LFMR|
 |LFMS|
-|LFN3|
-|LFN4|
-|LFN5|
 |LFNP|
-|LFZZ|
-|LSYA|
