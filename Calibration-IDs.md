@@ -1,7 +1,8 @@
 ### Identified Calibrations
 | ID | Year | Trans | Spec | Status |
 |----------------|------|-------|------|--------|
-|L831|2008-07|5MT|Euro|Alpha|
+|L831|2005|5MT|Euro||
+|L862|2008|5MT|Euro||
 |LFG1|2006-07|AT|Fed|Alpha|
 |LFG2|2006-07|6MT|Fed||
 |LFG3|2006-07|5MT|Fed|Alpha|
@@ -40,12 +41,10 @@
 |LFMA|2013-15|AT|Cali|Alpha|
 |LFZZ|???|???|Euro|Alpha|
 
-
 ### Unidentified Calibrations
 | ID | 
 |----------------|
 |L843|
-|L862|
 |LF4W|
 |LF6J|
 |LF8H|
