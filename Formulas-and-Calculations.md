@@ -24,8 +24,8 @@
 * Load Base (% cylinder fill) = (120 * MAF) / (engine displacement * air density * RPM)
 * Load Scaling = corrects load base for VE changes (includes VCT)
 * Load Limit = maximum cylinder efficiency across rpm range
-* Load A = min (load base, load limit) * load scaling
-* Load B = min (load base with idle correction, load limit) * load scaling
+* Load A = min (load base * load scaling, load limit) 
+* Load B = min (load base with idle correction * load scaling, load limit) 
 * Load Corrected = air density * load A / 0.0012
 * Load Corrected w/ Idle (Absolute) = air density * load B / 0.0012
 
@@ -53,7 +53,6 @@
       * P0133/P0421 Monitor
       * Rear O2S Trim
       * P0140 Rear O2S No Activity Monitor
-
 
 
 
