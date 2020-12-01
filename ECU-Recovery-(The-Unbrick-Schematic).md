@@ -1,10 +1,8 @@
 ### Circuit to build 
-
 ![](https://speeps.s3.amazonaws.com/theUnbrick.drawio_20-0707.png)
 
 ### PCM Connector pinouts for reference
-
-![](https://drive.google.com/uc?id=1rDvitK4GcfTvfRCyabH5ABQMVzNuYojX)
+![](https://speeps.s3.amazonaws.com/ecuHarnessPinOut.png)
 
 Parts
 * 1 x SparkFun FTDI Basic Breakout - 5V version
