@@ -5,16 +5,17 @@
 ![](https://speeps.s3.amazonaws.com/ecuHarnessPinOut.png)
 
 Parts
-* 1 x SparkFun FTDI Basic Breakout - 5V version
-* 1 x 555 Timer
-* 4 x 20Ω Resistor
-* 2 x 1kΩ Resistor
-* 1 x 47kΩ Resistor
-* 1 x 510Ω Resistor
-* 1 x 104pF Ceramic Capacitor
-* 1 x Momentary Switch
-* 1 x breadboard
-? x lots of jumper wire (both solid core and flexible)
+- 1 x SparkFun FTDI Basic Breakout - 5V version
+- 1 x 555 Timer
+- 4 x 20Ω Resistor
+- 2 x 1kΩ Resistor
+- 1 x 47kΩ Resistor
+- 1 x 510Ω Resistor
+- 1 x 104pF Ceramic Capacitor
+- 1 x Momentary Switch
+- 1 x breadboard
+- ? x lots of jumper wire (both solid core and flexible)
+
 
 Power Supply
 * I used an inexpensive switching DC Power Supply.
