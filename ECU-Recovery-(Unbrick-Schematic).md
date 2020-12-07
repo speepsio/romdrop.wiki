@@ -1,5 +1,5 @@
 ### Circuit to build 
-![](https://speeps.s3.amazonaws.com/theUnbrick.drawio_20-0707.png)
+![](https://speeps.s3.amazonaws.com/unbrick_201207.png)
 
 ### PCM Connector pinouts for reference
 ![](https://speeps.s3.amazonaws.com/ecuHarnessPinOut.png)
