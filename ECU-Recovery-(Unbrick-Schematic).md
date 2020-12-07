@@ -45,7 +45,8 @@ ECU should now be in boot mode, next!
 * Device And Kernal - Select "Generic BOOT Device" (bottom of list)
 * Communications Port - Select COM port use by Sparkfun FTDI
 * Device Setting - Use defaults
-* Connection Type - Select "Boot Mode", use defaults for remainder
+* Connection Type (Select Connection) - Select "Boot Mode" (if not selected already)
+* Connection Type (Recommended Speed) - deselect "Use Default", set to 57600 (optional)
 * Programming Options - Use defaults
 
 Communications will began and FDT will erase entire ECU
@@ -55,4 +56,4 @@ Communications will began and FDT will erase entire ECU
 * Browse for ROM ECU is to download using the button to right of textbox
 * Select "Program Flash"
 
-~6mins later, you should be unbricked 
+~4mins later, you should be unbricked 
