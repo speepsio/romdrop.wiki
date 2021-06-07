@@ -1,8 +1,15 @@
 ### Load Scaling - Uncorrected Load RAM Addresses for Logging
 
-Load scaling is best adjusted using uncorrected load versus the corrected load PID available thru OBD. To log uncorrected load, you must long with mode 23, and use the direct address of the parameter. Below the list of direct addresses for all supported roms on this platform. It's not alphabetized, just use [Cmd]/[Ctrl-F] in your browser to search for your calibration.
+Load scaling is best adjusted using uncorrected load versus the corrected load PID available thru OBD. To log uncorrected load, you must long with mode 23, and use the direct address of the parameter. Below the list of direct addresses for all supported roms on this platform. It's not alphabetized, just use [CMD-F]/[CTRL-F] in your browser to search for your calibration.  
+  
 
-|Cal-ID | Address |
+Add to logcfg.txt:  
+paramname = LOAD_UNCORR  
+mode = 0x23  
+paramid = ENTER RAM ADDR HERE  
+isfloat = 1  
+
+|Cal-ID | RAM Addr|
 |-------|---------|
 |lf5deg|0xffff6e68|
 |lfaceb|0xffff6e80|
