@@ -1,1 +1,1 @@
-![](https://speeps.s3.amazonaws.com/knoc...on+21-0315.png)
+![](https://speeps.s3.amazonaws.com/knock_detection+21-0315.png)
