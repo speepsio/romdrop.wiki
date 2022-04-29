@@ -21,7 +21,7 @@ Power Supply
 * I used an inexpensive switching DC Power Supply.
 
 Required Software
-* [Renesas Flash Development Toolkit (it's free!)](https://www.renesas.com/eu/en/software/D3017335.html)
+* [Renesas Flash Development Toolkit (it's free!)](https://www.renesas.com/us/en/software-tool/flash-development-toolkit-programming-gui)
 * Stock ROM Calibration (always keep a copy of your original rom)
 
 Note: All credit is given to those who worked out the magic. The folks at Tactrix along with some good people over at the Rom Raider forum. This is pretty much an adapted version based on parts immediately available at my local electronics store. Please excuse any circuit design mistakes... I'm no EE.
